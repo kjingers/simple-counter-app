@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple counter app - increment, decrement, and reset a counter value">
+    <title>Simple Counter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Simple Counter</h1>
+        </header>
+        <section class="counter-container">
+            <div id="counter-display" aria-live="polite" aria-atomic="true">0</div>
+            <div class="button-group">
+                <button id="decrement-btn" aria-label="Decrease counter by 1">-</button>
+                <button id="reset-btn" aria-label="Reset counter to zero">Reset</button>
+                <button id="increment-btn" aria-label="Increase counter by 1">+</button>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
